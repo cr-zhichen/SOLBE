@@ -352,6 +352,7 @@ def generate_pbxproj() -> str:
             "\t\t\tknownRegions = (",
             "\t\t\t\ten,",
             "\t\t\t\tja,",
+            '\t\t\t\t"zh-Hans",',
             "\t\t\t\tBase,",
             "\t\t\t);",
             f"\t\t\tmainGroup = {groups[()]['id']};",

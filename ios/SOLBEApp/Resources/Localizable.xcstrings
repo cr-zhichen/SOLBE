@@ -8,6 +8,12 @@
             "state": "translated",
             "value": "このデバイスでは Metal GPU を使用できません。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持 Metal GPU。"
+          }
         }
       }
     },
@@ -17,6 +23,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "光学データが見つかりません：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "找不到光学资源：%@"
           }
         }
       }
@@ -28,6 +40,12 @@
             "state": "translated",
             "value": "レンズプロファイル「%@」を読み込めませんでした。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法加载镜头配置文件“%@”。"
+          }
         }
       }
     },
@@ -37,6 +55,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "光学処理用の連携シェーダーを準備できませんでした：%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法准备光学桥接着色器：%@"
           }
         }
       }
@@ -48,6 +72,12 @@
             "state": "translated",
             "value": "レンズエミュレーション用の GPU メモリが不足しています（%@）。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用于镜头模拟的 GPU 显存不足（%@）。"
+          }
         }
       }
     },
@@ -57,6 +87,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "キャンセルしました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已取消"
           }
         }
       }
@@ -68,6 +104,12 @@
             "state": "translated",
             "value": "レンズ：レンズの PSF でぼかしを適用中（%lld%%）…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在使用镜头 PSF 计算散景（%lld%%）…"
+          }
         }
       }
     },
@@ -77,6 +119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フル解像度で RAW をデコード中（%@）…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以全分辨率解码 RAW（%@）…"
           }
         }
       }
@@ -88,12 +136,24 @@
             "state": "translated",
             "value": "結果"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "结果"
+          }
         }
       }
     },
     "LIMIT %lld": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上限 %lld"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "上限 %lld"
@@ -108,12 +168,24 @@
             "state": "translated",
             "value": "%@ · LAYERED"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · 分层"
+          }
         }
       }
     },
     "%lld%%": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld%%"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%lld%%"
@@ -128,12 +200,24 @@
             "state": "translated",
             "value": "%lld"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%lld"
+          }
         }
       }
     },
     "%@": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%@"
@@ -148,12 +232,24 @@
             "state": "translated",
             "value": "%@ · %@"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · %@"
+          }
         }
       }
     },
     "%@ %@": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ %@"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "%@ %@"
@@ -168,6 +264,12 @@
             "state": "translated",
             "value": "—"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "—"
+          }
         }
       }
     },
@@ -177,6 +279,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "未取り込み"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未导入"
           }
         }
       }
@@ -188,6 +296,12 @@
             "state": "translated",
             "value": "取り込み済み"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入"
+          }
         }
       }
     },
@@ -198,6 +312,12 @@
             "state": "translated",
             "value": "未取り込みの Depth Pro 2（%@）を取り込んでください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请导入缺失的 Depth Pro 2 模型：%@。"
+          }
         }
       }
     },
@@ -207,6 +327,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズのボケを使うには Depth Pro 2 S と H+ の両方を取り込んでください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请同时导入 Depth Pro 2 S 和 H+ 以启用镜头虚化。"
           }
         }
       }
@@ -224,6 +350,12 @@
             "state": "translated",
             "value": "このアプリについて／ライセンス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关于与许可协议"
+          }
         }
       }
     },
@@ -239,6 +371,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "SOLBE は Andrea Volpato 作の spektrafilm を基にした非公式の GPLv3 アプリです。同氏のフィルム・印画紙プロファイルとその派生 LUT は CC BY-SA 4.0 です。プロファイルは無改変です。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 是基于 Andrea Volpato 开发的 spektrafilm 的非官方 GPLv3 应用。其胶片与相纸配置文件及衍生 LUT 采用 CC BY-SA 4.0 许可，配置文件未作修改。"
           }
         }
       }
@@ -256,6 +394,12 @@
             "state": "translated",
             "value": "SOLBE は spektrafilm に収録された Hanatos の分光データを FP16 に変換しました。フィルターの出典も spektrafilm です。CIE、Stockman–Sharpe、Mallett–Yuksel などの色テーブルには Colour を使用しています。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE 将 spektrafilm 中的 Hanatos 光谱数据转换为 FP16，滤镜数据同样来自 spektrafilm。色度表（含 CIE、Stockman–Sharpe 与 Mallett–Yuksel 数据）由 Colour 提供。"
+          }
         }
       }
     },
@@ -271,6 +415,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルは別途導入します。LaMa（advimman/lama）と john-rocky（Daisuke Majima）による Core ML 版は Apache 2.0 です。SOLBE は 63 テンソルを FP32 のまま残して FP16 化し、コンパイル後に Apple Archive に梱包しました。Apple の Depth Pro 2 の重みは変換版を含め、Apple Machine Learning Research Model license により非商用の研究目的に限られます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可选模型需单独导入。LaMa（advimman/lama）及 john-rocky（Daisuke Majima）的 Core ML 转换版采用 Apache 2.0 许可；SOLBE 保留了 63 个 FP32 张量并将模型转为 FP16，编译后打包为 Apple Archive。Apple Depth Pro 2 权重（含转换版）受 Apple Machine Learning Research Model 许可约束，仅限非商业研究用途。"
           }
         }
       }
@@ -288,6 +438,12 @@
             "state": "translated",
             "value": "商標は各権利者に帰属します。SOLBE は各社と無関係です。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相关商标归各自所有者所有。SOLBE 为独立项目，与其无任何关联。"
+          }
         }
       }
     },
@@ -304,6 +460,12 @@
             "state": "translated",
             "value": "フルサイズ換算"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全画幅等效"
+          }
         }
       }
     },
@@ -313,6 +475,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "この環境では Core ML がモデルの複数の関数を読み込めません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Core ML 无法读取此模型的多函数结构。"
           }
         }
       }
@@ -324,6 +492,12 @@
             "state": "translated",
             "value": "深度推定に必要なメモリが不足しています。他のアプリを閉じて再試行してください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度估计所需内存不足。请关闭其他应用后重试。"
+          }
         }
       }
     },
@@ -333,6 +507,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルの読み込みか深度の推定に失敗しました。モデルを確認して再試行してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法加载模型或估计深度。请检查模型后重试。"
           }
         }
       }
@@ -344,6 +524,12 @@
             "state": "translated",
             "value": "書き出し用 · H+ を先読み中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出 · 正在预加载 H+…"
+          }
         }
       }
     },
@@ -353,6 +539,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プレビュー · %@ · 入力を準備中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预览 · %@ · 正在准备输入…"
           }
         }
       }
@@ -364,6 +556,12 @@
             "state": "translated",
             "value": "プレビュー · %@ · 深度を推定中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预览 · %@ · 正在估计深度…"
+          }
         }
       }
     },
@@ -373,6 +571,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プレビュー · ボケを描画中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预览 · 正在渲染散景…"
           }
         }
       }
@@ -384,6 +588,12 @@
             "state": "translated",
             "value": "深度推定に失敗しました"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度估计失败"
+          }
         }
       }
     },
@@ -393,6 +603,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "再試行"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重试"
           }
         }
       }
@@ -404,6 +620,12 @@
             "state": "translated",
             "value": "詳細"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "详情"
+          }
         }
       }
     },
@@ -413,6 +635,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "直前の書き出しログ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上次导出日志"
           }
         }
       }
@@ -424,6 +652,12 @@
             "state": "translated",
             "value": "現在の処理が終わり次第、中断します…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将在当前操作完成后停止…"
+          }
         }
       }
     },
@@ -433,6 +667,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "キャンセル中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在取消…"
           }
         }
       }
@@ -444,6 +684,12 @@
             "state": "translated",
             "value": "書き出しログ · %@"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出日志 · %@"
+          }
         }
       }
     },
@@ -453,6 +699,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "撮影レンズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原生镜头"
           }
         }
       }
@@ -464,6 +716,12 @@
             "state": "translated",
             "value": "レンズオフ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭镜头"
+          }
         }
       }
     },
@@ -473,6 +731,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "コピー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷贝"
           }
         }
       }
@@ -484,6 +748,12 @@
             "state": "translated",
             "value": "長押ししてドラッグ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "长按后拖动"
+          }
         }
       }
     },
@@ -493,6 +763,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "露出は調整できます。ホワイトバランス・彩度・自然な彩度はRAW専用です。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "可调整曝光。白平衡、饱和度与自然饱和度仅支持 RAW。"
           }
         }
       }
@@ -504,6 +780,12 @@
             "state": "translated",
             "value": "トーンコントラストはデジタルネガスキャン専用です。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色调对比度仅适用于负片直扫。"
+          }
         }
       }
     },
@@ -513,6 +795,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "直接スキャンではスキャナーが必要です。None はプリント時に選べます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直扫模式需要选择扫描仪；印相模式可选 None。"
           }
         }
       }
@@ -524,16 +812,27 @@
             "state": "translated",
             "value": "プリント経路"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "印相路径"
+          }
         }
       }
     },
-
     "Supported files": {
       "localizations": {
         "ja": {
           "stringUnit": {
             "state": "translated",
             "value": "対応ファイルを確認"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "查看支持的文件"
           }
         }
       }
@@ -545,6 +844,12 @@
             "state": "translated",
             "value": "変更あり"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已修改"
+          }
         }
       }
     },
@@ -554,6 +859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プレビューの高さ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预览高度"
           }
         }
       }
@@ -565,6 +876,12 @@
             "state": "translated",
             "value": "レンズを使用できません（撮影時の光学情報がありません）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头不可用 · 缺少光学 EXIF 信息"
+          }
         }
       }
     },
@@ -574,6 +891,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "H+ 準備中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备 H+…"
           }
         }
       }
@@ -585,6 +908,12 @@
             "state": "translated",
             "value": "写真を準備中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备照片…"
+          }
         }
       }
     },
@@ -594,6 +923,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "すべて"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全部"
           }
         }
       }
@@ -605,6 +940,12 @@
             "state": "translated",
             "value": "ネガ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负片"
+          }
         }
       }
     },
@@ -614,6 +955,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ポジ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反转片"
           }
         }
       }
@@ -625,6 +972,12 @@
             "state": "translated",
             "value": "映画"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电影卷"
+          }
         }
       }
     },
@@ -634,6 +987,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "処理なし"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直通"
           }
         }
       }
@@ -645,6 +1004,12 @@
             "state": "translated",
             "value": "閉じる"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
         }
       }
     },
@@ -654,6 +1019,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "端末情報"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "设备信息"
           }
         }
       }
@@ -665,6 +1036,12 @@
             "state": "translated",
             "value": "測定設定"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基准测试选项"
+          }
         }
       }
     },
@@ -675,12 +1052,24 @@
             "state": "translated",
             "value": "レンズエミュレーション"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW 镜头模拟"
+          }
         }
       }
     },
     "HS-1800": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HS-1800"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "HS-1800"
@@ -695,12 +1084,24 @@
             "state": "translated",
             "value": "SP-3000"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SP-3000"
+          }
         }
       }
     },
     "X5": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "X5"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "X5"
@@ -715,6 +1116,12 @@
             "state": "translated",
             "value": "ドラム"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "滚筒"
+          }
         }
       }
     },
@@ -724,6 +1131,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "引伸機 Y / M"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机 Y / M"
           }
         }
       }
@@ -735,12 +1148,24 @@
             "state": "translated",
             "value": "ガンマ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "伽马"
+          }
         }
       }
     },
     "FAST": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "FAST"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "FAST"
@@ -755,6 +1180,12 @@
             "state": "translated",
             "value": "SLOW"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SLOW"
+          }
         }
       }
     },
@@ -764,6 +1195,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAW 写真ではハレーションのハイライトブーストを無効にします。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW 照片会自动禁用光晕高光增强。"
           }
         }
       }
@@ -775,6 +1212,12 @@
             "state": "translated",
             "value": "%@ は認識できないモデルです。depthpro2-s_w1.aar、depthpro2-h_t2_w8.aar、lama_w1.aar、lenspacks_hc3.aar、または .mlmodelc を選んでください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法识别模型 %@。请选择 depthpro2-s_w1.aar、depthpro2-h_t2_w8.aar、lama_w1.aar、lenspacks_hc3.aar 或 .mlmodelc。"
+          }
         }
       }
     },
@@ -784,6 +1227,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "2560 の深度推論に必要なメモリが不足しています。2048 を選んで再試行してください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "2560 深度推理所需内存不足。请改选 2048 后重试。"
           }
         }
       }
@@ -795,6 +1244,12 @@
             "state": "translated",
             "value": "H+ 2560：書き出し用の 2560 px 深度を 1 パスで推定します。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H+ 2560：单遍估计 2560px 深度用于导出。"
+          }
         }
       }
     },
@@ -805,6 +1260,12 @@
             "state": "translated",
             "value": "H+ 2048：書き出し用の 2048 px 深度を 1 パスで推定します。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H+ 2048：单遍估计 2048px 深度用于导出。"
+          }
         }
       }
     },
@@ -814,6 +1275,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度の解像度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度分辨率"
           }
         }
       }
@@ -832,6 +1299,12 @@
             "state": "translated",
             "value": "%1$@（%2$@）をこの iPhone から削除します。ファイル App からいつでも取り込み直せます。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将从此 iPhone 中移除 %1$@（%2$@）。你随时可以从“文件”重新导入。"
+          }
         }
       }
     },
@@ -845,6 +1318,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "120 mm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "120 mm"
@@ -866,6 +1345,12 @@
             "state": "translated",
             "value": "16 mm"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16 mm"
+          }
         }
       }
     },
@@ -879,6 +1364,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16-bit PNG"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "16-bit PNG"
@@ -900,6 +1391,12 @@
             "state": "translated",
             "value": "16-bit TIFF"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "16-bit TIFF"
+          }
         }
       }
     },
@@ -913,6 +1410,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "35 mm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "35 mm"
@@ -934,6 +1437,12 @@
             "state": "translated",
             "value": "60 mm"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "60 mm"
+          }
         }
       }
     },
@@ -947,6 +1456,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "8 mm"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "8 mm"
@@ -968,6 +1483,12 @@
             "state": "translated",
             "value": "必要な色空間がこのデバイスでは利用できません。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持所需的色彩空间。"
+          }
         }
       }
     },
@@ -981,6 +1502,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ACES RGC"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "ACES RGC"
@@ -1002,6 +1529,12 @@
             "state": "translated",
             "value": "有効"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已启用"
+          }
         }
       }
     },
@@ -1018,6 +1551,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "適合サーフェス"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自适应曲面"
           }
         }
       }
@@ -1036,6 +1575,12 @@
             "state": "translated",
             "value": "適合ウィンドウ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自适应窗口"
+          }
         }
       }
     },
@@ -1052,6 +1597,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アルゴリズム"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "算法"
           }
         }
       }
@@ -1070,6 +1621,12 @@
             "state": "translated",
             "value": "フィルム、プリント、効果、ProRAWのすべての設定が初期状態に戻ります。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "所有胶片、印相、效果与 ProRAW 设置都将恢复为默认值。"
+          }
         }
       }
     },
@@ -1079,6 +1636,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度マップ画像も書き出す"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同时导出深度图"
           }
         }
       }
@@ -1097,6 +1660,12 @@
             "state": "translated",
             "value": "すでに書き出し中です。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已有导出任务正在进行中。"
+          }
         }
       }
     },
@@ -1114,6 +1683,12 @@
             "state": "translated",
             "value": "H+ の演算ごとの推定コストを集計中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在分析 H+ 计算计划…"
+          }
         }
       }
     },
@@ -1123,6 +1698,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "絞り"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光圈"
           }
         }
       }
@@ -1141,12 +1722,24 @@
             "state": "translated",
             "value": "絞り・フォーカス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光圈与对焦"
+          }
         }
       }
     },
     "Apple ProRAW": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple ProRAW"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Apple ProRAW"
@@ -1168,6 +1761,12 @@
             "state": "translated",
             "value": "Apple ProRAWを検出"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已检测到 Apple ProRAW"
+          }
         }
       }
     },
@@ -1184,6 +1783,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズ処理中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在应用镜头效果…"
           }
         }
       }
@@ -1202,6 +1807,12 @@
             "state": "translated",
             "value": "撮影時設定"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按拍摄设置"
+          }
         }
       }
     },
@@ -1211,6 +1822,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "撮影時 WB"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍摄时白平衡"
           }
         }
       }
@@ -1222,6 +1839,12 @@
             "state": "translated",
             "value": "アスペクト比"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "宽高比"
+          }
         }
       }
     },
@@ -1231,6 +1854,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "自動"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动"
           }
         }
       }
@@ -1242,6 +1871,12 @@
             "state": "translated",
             "value": "高解像度を自動縮小（10〜20MP）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高分辨率自动缩放（10–20 MP）"
+          }
         }
       }
     },
@@ -1251,6 +1886,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "高解像度を自動縮小（約12MP / 1/4）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高分辨率自动缩放（约 12 MP）"
           }
         }
       }
@@ -1269,6 +1910,12 @@
             "state": "translated",
             "value": "自動露出"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自动曝光"
+          }
         }
       }
     },
@@ -1285,6 +1932,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "平均"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "平均测光"
           }
         }
       }
@@ -1303,12 +1956,24 @@
             "state": "translated",
             "value": "演算エンジン"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "计算后端"
+          }
         }
       }
     },
     "Bayer RAW": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bayer RAW"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Bayer RAW"
@@ -1330,6 +1995,12 @@
             "state": "translated",
             "value": "Bayer RAWを検出"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已检测到 Bayer RAW"
+          }
         }
       }
     },
@@ -1346,6 +2017,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ベンチマーク"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "基准测试"
           }
         }
       }
@@ -1364,6 +2041,12 @@
             "state": "translated",
             "value": "フィルム現像（GPU 直結）を計測中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试胶片模拟（GPU 直连）…"
+          }
         }
       }
     },
@@ -1380,6 +2063,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GPU 行列積（TensorOps と MPSGraph）を計測中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试 GPU 矩阵乘法（TensorOps vs MPSGraph）…"
           }
         }
       }
@@ -1398,6 +2087,12 @@
             "state": "translated",
             "value": "ハードウェア HEIC / JPEG 書き出しを計測中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试硬件 HEIC 与 JPEG 导出…"
+          }
         }
       }
     },
@@ -1414,6 +2109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Layered ボケ（GPU 直結）を計測中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试分层散景（GPU 直连）…"
           }
         }
       }
@@ -1432,6 +2133,12 @@
             "state": "translated",
             "value": "RAW / 画像デコードを計測中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在测试 RAW / 照片解码…"
+          }
         }
       }
     },
@@ -1448,6 +2155,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "黒レベル"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黑电平"
           }
         }
       }
@@ -1466,6 +2179,12 @@
             "state": "translated",
             "value": "ブラックポイント補正"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黑点校正"
+          }
         }
       }
     },
@@ -1479,6 +2198,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Black Pro-Mist"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Black Pro-Mist"
@@ -1500,6 +2225,12 @@
             "state": "translated",
             "value": "ブルーム強度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "柔光强度"
+          }
         }
       }
     },
@@ -1516,6 +2247,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ブルームサイズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "柔光范围"
           }
         }
       }
@@ -1534,6 +2271,12 @@
             "state": "translated",
             "value": "B"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝"
+          }
         }
       }
     },
@@ -1550,6 +2293,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "青層ガンマ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "蓝层伽马"
           }
         }
       }
@@ -1568,6 +2317,12 @@
             "state": "translated",
             "value": "ブースト"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "增强"
+          }
         }
       }
     },
@@ -1584,6 +2339,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ブースト範囲"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "增强范围"
           }
         }
       }
@@ -1602,6 +2363,12 @@
             "state": "translated",
             "value": "反射減衰"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反射衰减"
+          }
         }
       }
     },
@@ -1618,6 +2385,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "反射回数"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反射次数"
           }
         }
       }
@@ -1636,6 +2409,12 @@
             "state": "translated",
             "value": "テストチャートを生成できませんでした。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法生成测试图卡。"
+          }
         }
       }
     },
@@ -1653,6 +2432,12 @@
             "state": "translated",
             "value": "バイパス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直通"
+          }
         }
       }
     },
@@ -1666,6 +2451,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CAM16-UCS"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "CAM16-UCS"
@@ -1687,6 +2478,12 @@
             "state": "translated",
             "value": "CIE xy"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CIE xy"
+          }
         }
       }
     },
@@ -1704,6 +2501,12 @@
             "state": "translated",
             "value": "CPUリファレンス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CPU 参考实现"
+          }
         }
       }
     },
@@ -1714,6 +2517,12 @@
             "state": "translated",
             "value": "カメラ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机"
+          }
         }
       }
     },
@@ -1723,6 +2532,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カメラとレンズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机与镜头"
           }
         }
       }
@@ -1741,6 +2556,12 @@
             "state": "translated",
             "value": "カメラ拡散フィルター"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机柔光滤镜"
+          }
         }
       }
     },
@@ -1757,6 +2578,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カメラ露出 (EV)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机曝光 (EV)"
           }
         }
       }
@@ -1775,6 +2602,12 @@
             "state": "translated",
             "value": "カメラレンズぼかし (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相机镜头模糊 (µm)"
+          }
         }
       }
     },
@@ -1792,6 +2625,12 @@
             "state": "translated",
             "value": "キャンセル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "取消"
+          }
         }
       }
     },
@@ -1801,6 +2640,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "撮影設定"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍摄参数"
           }
         }
       }
@@ -1819,6 +2664,12 @@
             "state": "translated",
             "value": "中央部重点"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中央重点测光"
+          }
         }
       }
     },
@@ -1836,6 +2687,12 @@
             "state": "translated",
             "value": "RAWデコーダーの準備を確認中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在检查 RAW 解码器资源…"
+          }
         }
       }
     },
@@ -1849,6 +2706,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "CineBloom"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "CineBloom"
@@ -1870,6 +2733,12 @@
             "state": "translated",
             "value": "シネマフィルム"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "电影卷"
+          }
         }
       }
     },
@@ -1886,6 +2755,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "銘玉レンズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典镜头"
           }
         }
       }
@@ -1904,6 +2779,12 @@
             "state": "translated",
             "value": "カラープロファイル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色彩配置文件"
+          }
         }
       }
     },
@@ -1920,6 +2801,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色空間"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色彩空间"
           }
         }
       }
@@ -1938,6 +2825,12 @@
             "state": "translated",
             "value": "H+ で ANE (.all) も比較する"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 H+ 上对比 ANE (.all)"
+          }
         }
       }
     },
@@ -1954,6 +2847,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルをコンパイル中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在编译模型…"
           }
         }
       }
@@ -1972,6 +2871,12 @@
             "state": "translated",
             "value": "カラープロファイルを変換中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在转换色彩配置文件…"
+          }
         }
       }
     },
@@ -1988,6 +2893,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "コピー済み"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已拷贝"
           }
         }
       }
@@ -2006,6 +2917,12 @@
             "state": "translated",
             "value": "結果をコピー"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷贝报告"
+          }
         }
       }
     },
@@ -2022,6 +2939,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルをコピー中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在拷贝模型…"
           }
         }
       }
@@ -2040,6 +2963,12 @@
             "state": "translated",
             "value": "コア強度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心强度"
+          }
         }
       }
     },
@@ -2056,6 +2985,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "コアサイズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "核心尺寸"
           }
         }
       }
@@ -2074,6 +3009,12 @@
             "state": "translated",
             "value": "モデルのアーカイブを展開できませんでした: %@"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法解压模型归档：%@"
+          }
         }
       }
     },
@@ -2090,6 +3031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ を読み込めませんでした: %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法读取 %1$@：%2$@"
           }
         }
       }
@@ -2108,6 +3055,12 @@
             "state": "translated",
             "value": "カプラー強度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "成色剂强度"
+          }
         }
       }
     },
@@ -2124,6 +3077,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "カット強度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截止强度"
           }
         }
       }
@@ -2142,6 +3101,12 @@
             "state": "translated",
             "value": "カットオフ波長 (nm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "截止波长 (nm)"
+          }
         }
       }
     },
@@ -2158,6 +3123,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "シアン基準値 (C)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "青色中性值 (C)"
           }
         }
       }
@@ -2176,6 +3147,12 @@
             "state": "translated",
             "value": "DIRカプラー"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DIR 成色剂"
+          }
         }
       }
     },
@@ -2193,6 +3170,12 @@
             "state": "translated",
             "value": "DB 基準フィルターを使用"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "使用数据库中性滤镜"
+          }
         }
       }
     },
@@ -2202,6 +3185,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "撮影日時"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拍摄日期"
           }
         }
       }
@@ -2220,6 +3209,12 @@
             "state": "translated",
             "value": "写真を読み込み中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在解码照片…"
+          }
         }
       }
     },
@@ -2236,6 +3231,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAWをフル解像度で現像中（RAW 8）…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以全分辨率解码 RAW（RAW 8）…"
           }
         }
       }
@@ -2254,6 +3255,12 @@
             "state": "translated",
             "value": "RAWをフル解像度で現像中（RAW 9）…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以全分辨率解码 RAW（RAW 9）…"
+          }
         }
       }
     },
@@ -2270,6 +3277,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAWを現像中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在解码 RAW…"
           }
         }
       }
@@ -2288,6 +3301,12 @@
             "state": "translated",
             "value": "削除"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "删除"
+          }
         }
       }
     },
@@ -2304,6 +3323,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ を削除しますか？"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "要删除 %@ 吗？"
           }
         }
       }
@@ -2322,6 +3347,12 @@
             "state": "translated",
             "value": "濃度カーブガンマ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "密度曲线伽马"
+          }
         }
       }
     },
@@ -2335,6 +3366,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "深度"
@@ -2356,6 +3393,12 @@
             "state": "translated",
             "value": "深度マップ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度图"
+          }
         }
       }
     },
@@ -2372,6 +3415,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度モデル"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度模型"
           }
         }
       }
@@ -2390,6 +3439,12 @@
             "state": "translated",
             "value": "Depth Pro 2（%@）：あと約 %lld 秒…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depth Pro 2（%@）：剩余约 %lld 秒…"
+          }
         }
       }
     },
@@ -2406,6 +3461,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度マップの準備が完了しました…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度图已就绪…"
           }
         }
       }
@@ -2424,6 +3485,12 @@
             "state": "translated",
             "value": "現像液の疲労"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "显影液疲劳"
+          }
         }
       }
     },
@@ -2440,6 +3507,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ダイクロイックフィルター補正"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "二向色滤镜校正"
           }
         }
       }
@@ -2458,6 +3531,12 @@
             "state": "translated",
             "value": "拡散サイズ (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扩散尺寸 (µm)"
+          }
         }
       }
     },
@@ -2475,6 +3554,12 @@
             "state": "translated",
             "value": "拡散テール (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扩散拖尾 (µm)"
+          }
         }
       }
     },
@@ -2488,6 +3573,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Display P3"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Display P3"
@@ -2509,6 +3600,12 @@
             "state": "translated",
             "value": "完了"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "完成"
+          }
         }
       }
     },
@@ -2525,6 +3622,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ダブルタップでズームをリセット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "双击重置缩放"
           }
         }
       }
@@ -2543,6 +3646,12 @@
             "state": "translated",
             "value": "iCloud から %1$@ をダウンロード中: %2$@ / %3$@（%4$lld 秒）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在从 iCloud 下载 %1$@：%2$@ / %3$@（%4$lld 秒）"
+          }
         }
       }
     },
@@ -2552,6 +3661,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAW モデルをダウンロード中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在下载 RAW 模型…"
           }
         }
       }
@@ -2570,6 +3685,12 @@
             "state": "translated",
             "value": "iCloud からダウンロードしてコピーしています。数分かかる場合があります。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在从 iCloud 下载并拷贝，可能需要几分钟。"
+          }
         }
       }
     },
@@ -2586,6 +3707,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "効果"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "效果"
           }
         }
       }
@@ -2604,6 +3731,12 @@
             "state": "translated",
             "value": "カーブ変形を有効にする"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用曲线变形"
+          }
         }
       }
     },
@@ -2620,6 +3753,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "DIRカプラーを有効にする"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用 DIR 成色剂"
           }
         }
       }
@@ -2638,6 +3777,12 @@
             "state": "translated",
             "value": "拡散フィルターを有効にする"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用柔光滤镜"
+          }
         }
       }
     },
@@ -2654,6 +3799,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "グレアを有効にする"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用眩光"
           }
         }
       }
@@ -2672,6 +3823,12 @@
             "state": "translated",
             "value": "粒子を有効にする"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用颗粒"
+          }
         }
       }
     },
@@ -2688,6 +3845,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハレーションを有効にする"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "启用光晕"
           }
         }
       }
@@ -2706,6 +3869,12 @@
             "state": "translated",
             "value": "%1$@（%2$lld × %3$lld）にエンコード中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在编码 %1$@（%2$lld × %3$lld）…"
+          }
         }
       }
     },
@@ -2722,6 +3891,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "画像をエンコード中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在编码照片…"
           }
         }
       }
@@ -2740,6 +3915,12 @@
             "state": "translated",
             "value": "引伸機"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机"
+          }
         }
       }
     },
@@ -2756,6 +3937,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "引伸機拡散フィルター"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机柔光滤镜"
           }
         }
       }
@@ -2774,6 +3961,12 @@
             "state": "translated",
             "value": "引伸機光源"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机光源"
+          }
         }
       }
     },
@@ -2790,6 +3983,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "引伸機レンズぼかし"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机镜头模糊"
           }
         }
       }
@@ -2808,6 +4007,12 @@
             "state": "translated",
             "value": "エラー"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "错误"
+          }
         }
       }
     },
@@ -2817,6 +4022,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "予想ファイルサイズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预估大小"
           }
         }
       }
@@ -2835,6 +4046,12 @@
             "state": "translated",
             "value": "深度を推定中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在估计深度…"
+          }
         }
       }
     },
@@ -2844,6 +4061,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フルスクリーンを終了"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "退出全屏"
           }
         }
       }
@@ -2862,6 +4085,12 @@
             "state": "translated",
             "value": "エキスパート"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "专家模式"
+          }
         }
       }
     },
@@ -2878,6 +4107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "書き出し"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出"
           }
         }
       }
@@ -2896,6 +4131,12 @@
             "state": "translated",
             "value": "書き出し深度解像度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出深度分辨率"
+          }
         }
       }
     },
@@ -2912,6 +4153,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "書き出しに失敗しました"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出失败"
           }
         }
       }
@@ -2930,6 +4177,12 @@
             "state": "translated",
             "value": "写真を書き出す"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出照片"
+          }
         }
       }
     },
@@ -2946,6 +4199,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "書き出しの処理方法"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出处理方式"
           }
         }
       }
@@ -2964,6 +4223,12 @@
             "state": "translated",
             "value": "利用可能なメモリに収めるため、書き出し解像度を %1$lld × %2$lld に縮小しました。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "为适应可用内存，导出分辨率已降至 %1$lld × %2$lld。"
+          }
         }
       }
     },
@@ -2980,6 +4245,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "SOLBEがバックグラウンドに移動したため、書き出しが中断されました。書き出し中はアプリを開いたままにして、もう一度お試しください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "因 SOLBE 切换至后台，导出已中断。请在导出期间保持应用在前台，然后重试。"
           }
         }
       }
@@ -2998,6 +4269,12 @@
             "state": "translated",
             "value": "フル解像度で書き出し中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在以全分辨率导出…"
+          }
         }
       }
     },
@@ -3015,6 +4292,12 @@
             "state": "translated",
             "value": "露出とフォーマット"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曝光与画幅"
+          }
         }
       }
     },
@@ -3024,6 +4307,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "露出補正"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曝光偏移"
           }
         }
       }
@@ -3042,6 +4331,12 @@
             "state": "translated",
             "value": "撮影露出を自動相殺"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "曝光补偿"
+          }
         }
       }
     },
@@ -3058,6 +4353,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "展開したファイル %@ が SHA-256 チェックサムと一致しません。アーカイブが破損しています。もう一度ダウンロードしてください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解压后的文件 %@ 与 SHA-256 校验和不匹配。归档已损坏，请重新下载。"
           }
         }
       }
@@ -3076,6 +4377,12 @@
             "state": "translated",
             "value": "展開したファイル %1$@ のサイズが正しくありません（%2$lld バイト、正しくは %3$lld バイト）。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解压后的文件 %1$@ 大小有误（%2$lld 字节，应为 %3$lld 字节）。"
+          }
         }
       }
     },
@@ -3092,6 +4399,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルを展開中… %lld%%"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在解压模型… %lld%%"
           }
         }
       }
@@ -3110,6 +4423,12 @@
             "state": "translated",
             "value": "高感度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高速层"
+          }
         }
       }
     },
@@ -3126,6 +4445,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "高感度層ガンマ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高速层伽马"
           }
         }
       }
@@ -3144,6 +4469,12 @@
             "state": "translated",
             "value": "ファイル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "文件"
+          }
         }
       }
     },
@@ -3160,6 +4491,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片"
           }
         }
       }
@@ -3178,6 +4515,12 @@
             "state": "translated",
             "value": "フィルムフォーマット"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片画幅"
+          }
         }
       }
     },
@@ -3194,6 +4537,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルムグレア"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片眩光"
           }
         }
       }
@@ -3212,6 +4561,12 @@
             "state": "translated",
             "value": "標準"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "经典"
+          }
         }
       }
     },
@@ -3228,6 +4583,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色素雲"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "染料云"
           }
         }
       }
@@ -3246,6 +4607,12 @@
             "state": "translated",
             "value": "フィルム粒子"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片颗粒"
+          }
         }
       }
     },
@@ -3262,6 +4629,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム銘柄"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片型号"
           }
         }
       }
@@ -3280,6 +4653,12 @@
             "state": "translated",
             "value": "フィルムシミュレーションはバイパス中（None）です。有効にするには「フィルム」タブで銘柄を選んでください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片模拟当前已直通（None）。请在“胶片”标签页选择胶片型号以启用。"
+          }
         }
       }
     },
@@ -3296,6 +4675,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルムシミュレーションはオフです。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片模拟已关闭。"
           }
         }
       }
@@ -3314,6 +4699,12 @@
             "state": "translated",
             "value": "フィルム: None"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：None"
+          }
         }
       }
     },
@@ -3330,6 +4721,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：粒状を加えています"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在添加颗粒"
           }
         }
       }
@@ -3348,6 +4745,12 @@
             "state": "translated",
             "value": "フィルム：ハレーションを適用中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在添加光晕"
+          }
         }
       }
     },
@@ -3364,6 +4767,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：粒状を合成中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在混合颗粒"
           }
         }
       }
@@ -3382,6 +4791,12 @@
             "state": "translated",
             "value": "フィルム：ネガを現像中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在冲洗负片"
+          }
         }
       }
     },
@@ -3398,6 +4813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：印画紙を現像中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在冲洗相纸"
           }
         }
       }
@@ -3416,6 +4837,12 @@
             "state": "translated",
             "value": "フィルム：光を拡散中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在扩散光线"
+          }
         }
       }
     },
@@ -3432,6 +4859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：プリント光を拡散中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在扩散印相光线"
           }
         }
       }
@@ -3450,6 +4883,12 @@
             "state": "translated",
             "value": "フィルム：ネガを露光中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在曝光负片"
+          }
         }
       }
     },
@@ -3466,6 +4905,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：印画紙を露光中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在曝光相纸"
           }
         }
       }
@@ -3484,6 +4929,12 @@
             "state": "translated",
             "value": "フィルム：仕上げ中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在收尾"
+          }
         }
       }
     },
@@ -3500,6 +4951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：フィルムを準備中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在准备胶片"
           }
         }
       }
@@ -3518,6 +4975,12 @@
             "state": "translated",
             "value": "フィルム：ネガをスキャン中"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在扫描负片"
+          }
         }
       }
     },
@@ -3534,6 +4997,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルム：プリントをスキャン中"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "胶片：正在扫描相纸"
           }
         }
       }
@@ -3552,6 +5021,12 @@
             "state": "translated",
             "value": "フィルター種類"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "滤镜系列"
+          }
         }
       }
     },
@@ -3561,6 +5036,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "焦点距離"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "焦距"
           }
         }
       }
@@ -3579,6 +5060,12 @@
             "state": "translated",
             "value": "フォーマット"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "格式"
+          }
         }
       }
     },
@@ -3596,6 +5083,12 @@
             "state": "translated",
             "value": "フル解像度で書き出し"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全分辨率导出"
+          }
         }
       }
     },
@@ -3605,6 +5098,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フルスクリーン表示"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "全屏预览"
           }
         }
       }
@@ -3623,6 +5122,12 @@
             "state": "translated",
             "value": "GPU 行列積（TensorOps と MPSGraph）を比較する"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "对比 GPU 矩阵乘法（TensorOps vs MPSGraph）"
+          }
         }
       }
     },
@@ -3639,6 +5144,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "GPU処理に失敗しました。もう一度お試しください。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "GPU 处理失败，请重试。"
           }
         }
       }
@@ -3657,6 +5168,12 @@
             "state": "translated",
             "value": "印画紙コントラスト"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相纸反差"
+          }
         }
       }
     },
@@ -3673,6 +5190,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "印画紙のぼけ (µm)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相纸模糊 (µm)"
           }
         }
       }
@@ -3691,6 +5214,12 @@
             "state": "translated",
             "value": "引き伸ばしレンズのぼけ (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机镜头模糊 (µm)"
+          }
         }
       }
     },
@@ -3707,6 +5236,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色域マッピング"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色域映射"
           }
         }
       }
@@ -3725,6 +5260,12 @@
             "state": "translated",
             "value": "グレアぼかし"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "眩光模糊"
+          }
         }
       }
     },
@@ -3741,6 +5282,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "グレア強度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "眩光比例"
           }
         }
       }
@@ -3759,6 +5306,12 @@
             "state": "translated",
             "value": "グレアの粗さ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "眩光粗糙度"
+          }
         }
       }
     },
@@ -3776,6 +5329,12 @@
             "state": "translated",
             "value": "硝材透過の色味"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜片透射色偏"
+          }
         }
       }
     },
@@ -3789,6 +5348,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glimmerglass"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Glimmerglass"
@@ -3810,6 +5375,12 @@
             "state": "translated",
             "value": "G"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绿"
+          }
         }
       }
     },
@@ -3826,6 +5397,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "緑層ガンマ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "绿层伽马"
           }
         }
       }
@@ -3844,6 +5421,12 @@
             "state": "translated",
             "value": "H+ の演算ごとの推定コストを表示する"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "H+ 计算计划（各算子开销）"
+          }
         }
       }
     },
@@ -3857,6 +5440,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "HEIC"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "HEIC"
@@ -3878,6 +5467,12 @@
             "state": "translated",
             "value": "ハレーション・散乱"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光晕与散射"
+          }
         }
       }
     },
@@ -3894,6 +5489,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハレーション量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光晕强度"
           }
         }
       }
@@ -3912,6 +5513,12 @@
             "state": "translated",
             "value": "ハレーションスケール"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光晕比例"
+          }
         }
       }
     },
@@ -3928,6 +5535,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハレーションσ (µm)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光晕 σ (µm)"
           }
         }
       }
@@ -3946,6 +5559,12 @@
             "state": "translated",
             "value": "ハロー強度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "晕圈强度"
+          }
         }
       }
     },
@@ -3962,6 +5581,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハローサイズ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "晕圈尺寸"
           }
         }
       }
@@ -3980,6 +5605,12 @@
             "state": "translated",
             "value": "ハロー暖色度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "晕圈暖度"
+          }
         }
       }
     },
@@ -3993,6 +5624,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hanatos 2025"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Hanatos 2025"
@@ -4014,6 +5651,12 @@
             "state": "translated",
             "value": "高解像度の画像のため、Layeredの書き出しにはかなり時間がかかる。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高分辨率图片采用分层导出耗时较长。"
+          }
         }
       }
     },
@@ -4030,6 +5673,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハイライト玉ボケ強調"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高光光斑增强"
           }
         }
       }
@@ -4048,6 +5697,12 @@
             "state": "translated",
             "value": "ハイライトブースト (EV)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高光增强 (EV)"
+          }
         }
       }
     },
@@ -4064,6 +5719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "EDR 適用量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "EDR 强度"
           }
         }
       }
@@ -4082,6 +5743,12 @@
             "state": "translated",
             "value": "ハイライト保護 (EV)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高光保护 (EV)"
+          }
         }
       }
     },
@@ -4098,6 +5765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ハイライト重点"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "高光重点测光"
           }
         }
       }
@@ -4116,6 +5789,12 @@
             "state": "translated",
             "value": "ヒストグラム"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "直方图"
+          }
         }
       }
     },
@@ -4132,6 +5811,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "長押しで元画像"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住对比原图"
           }
         }
       }
@@ -4150,6 +5835,12 @@
             "state": "translated",
             "value": "長押しで元のRAWを表示"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按住对比原始 RAW"
+          }
         }
       }
     },
@@ -4167,12 +5858,24 @@
             "state": "translated",
             "value": "IRカットフィルター"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "红外截止滤镜"
+          }
         }
       }
     },
     "ISO": {
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ISO"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "ISO"
@@ -4186,6 +5889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "画像とデコード"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图像与解码"
           }
         }
       }
@@ -4204,6 +5913,12 @@
             "state": "translated",
             "value": "読み込む"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入"
+          }
         }
       }
     },
@@ -4220,6 +5935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度モデルを取り込む"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入深度模型"
           }
         }
       }
@@ -4238,6 +5959,12 @@
             "state": "translated",
             "value": "レンズデータを取り込む"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入镜头数据"
+          }
         }
       }
     },
@@ -4254,6 +5981,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ProRAW DNG、RAW、または写真を読み込んで開始してください"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入 ProRAW DNG、RAW 或照片以开始"
           }
         }
       }
@@ -4272,6 +6005,12 @@
             "state": "translated",
             "value": "取り込みに失敗しました（%1$@ 中）: %2$@"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@时导入失败：%2$@"
+          }
         }
       }
     },
@@ -4288,6 +6027,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイルから取り込む…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从“文件”导入…"
           }
         }
       }
@@ -4306,6 +6051,12 @@
             "state": "translated",
             "value": "取り込んだデータ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已导入数据"
+          }
         }
       }
     },
@@ -4322,6 +6073,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルを取り込み中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在导入模型…"
           }
         }
       }
@@ -4340,6 +6097,12 @@
             "state": "translated",
             "value": "取り込み中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在导入…"
+          }
         }
       }
     },
@@ -4356,6 +6119,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "合焦面の収差"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "合焦像差"
           }
         }
       }
@@ -4374,6 +6143,12 @@
             "state": "translated",
             "value": "入力色域圧縮"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输入色域压缩"
+          }
         }
       }
     },
@@ -4391,6 +6166,12 @@
             "state": "translated",
             "value": "層間抑制"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "层间抑制"
+          }
         }
       }
     },
@@ -4404,6 +6185,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JPEG"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "JPEG"
@@ -4425,6 +6212,12 @@
             "state": "translated",
             "value": "JzAzBz"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "JzAzBz"
+          }
         }
       }
     },
@@ -4441,6 +6234,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LUT解像度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LUT 分辨率"
           }
         }
       }
@@ -4459,6 +6258,12 @@
             "state": "translated",
             "value": "LaMa（前景の裏の背景補完）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LaMa（前景遮挡背景补全）"
+          }
         }
       }
     },
@@ -4475,6 +6280,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Layered"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分层"
           }
         }
       }
@@ -4493,6 +6304,12 @@
             "state": "translated",
             "value": "レンズ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头"
+          }
         }
       }
     },
@@ -4509,6 +6326,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズエミュレーション"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头模拟"
           }
         }
       }
@@ -4527,6 +6350,12 @@
             "state": "translated",
             "value": "レンズデータ：高精細（96 px）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头数据：高精（96 px）"
+          }
         }
       }
     },
@@ -4544,10 +6373,15 @@
             "state": "translated",
             "value": "レンズエミュレーションはオフです。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头模拟已关闭。"
+          }
         }
       }
     },
-
     "Lens: aligning depth edges to the image…": {
       "extractionState": "manual",
       "localizations": {
@@ -4561,6 +6395,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズ：深度の輪郭を画像に合わせ込み中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在将深度边缘与图像对齐…"
           }
         }
       }
@@ -4579,6 +6419,12 @@
             "state": "translated",
             "value": "レンズ：前景の裏の背景を LaMa で補完中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在使用 LaMa 补全遮挡背景…"
+          }
         }
       }
     },
@@ -4595,6 +6441,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズ：GPU 処理を完了中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在完成 GPU 处理…"
           }
         }
       }
@@ -4613,6 +6465,12 @@
             "state": "translated",
             "value": "レンズ：結果を読み出し中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在回读处理结果…"
+          }
         }
       }
     },
@@ -4629,6 +6487,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズ：前景に隠れた背景を復元中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在重建前景后的遮挡背景…"
           }
         }
       }
@@ -4647,6 +6511,12 @@
             "state": "translated",
             "value": "レンズ：深度レイヤー %1$lld/%2$lld を描画中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在渲染深度图层 %1$lld/%2$lld…"
+          }
         }
       }
     },
@@ -4663,6 +6533,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズ：内面反射グレアと歪曲を適用中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头：正在应用内反射眩光与畸变…"
           }
         }
       }
@@ -4681,6 +6557,12 @@
             "state": "translated",
             "value": "明度圧縮"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "明度压缩"
+          }
         }
       }
     },
@@ -4694,6 +6576,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "上限"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "上限"
@@ -4715,6 +6603,12 @@
             "state": "translated",
             "value": "読み込む"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "加载"
+          }
         }
       }
     },
@@ -4731,6 +6625,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ローカルトーンマップ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局部色调映射"
           }
         }
       }
@@ -4749,6 +6649,12 @@
             "state": "translated",
             "value": "マゼンタ基準値 (M)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "品红中性值 (M)"
+          }
         }
       }
     },
@@ -4766,6 +6672,12 @@
             "state": "translated",
             "value": "マゼンタシフト (M)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "品红偏移 (M)"
+          }
         }
       }
     },
@@ -4779,6 +6691,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mallett 2019"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Mallett 2019"
@@ -4800,6 +6718,12 @@
             "state": "translated",
             "value": "評価測光"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "矩阵测光"
+          }
         }
       }
     },
@@ -4817,6 +6741,12 @@
             "state": "translated",
             "value": "中央値"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中位数"
+          }
         }
       }
     },
@@ -4826,6 +6756,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "メモリ保護（解像度上限）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内存安全上限"
           }
         }
       }
@@ -4840,6 +6776,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Metal GPU"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Metal GPU"
@@ -4861,6 +6803,12 @@
             "state": "translated",
             "value": "測光方式"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测光模式"
+          }
         }
       }
     },
@@ -4877,6 +6825,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "微細構造"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "微结构"
           }
         }
       }
@@ -4895,6 +6849,12 @@
             "state": "translated",
             "value": "中感度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "中速层"
+          }
         }
       }
     },
@@ -4911,6 +6871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "マルチゾーン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "多区测光"
           }
         }
       }
@@ -4929,6 +6895,12 @@
             "state": "translated",
             "value": "周辺減光"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暗角"
+          }
         }
       }
     },
@@ -4945,6 +6917,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ネガフィルム"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负片"
           }
         }
       }
@@ -4963,6 +6941,12 @@
             "state": "translated",
             "value": "%@ 用の Depth Pro 2 モデルがインストールされていません"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未安装适用于 %@ 的 Depth Pro 2 模型"
+          }
         }
       }
     },
@@ -4979,6 +6963,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ に Depth Pro 2 モデルまたはモデルのアーカイブが見つかりません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在 %@ 中未找到 Depth Pro 2 模型或模型归档。"
           }
         }
       }
@@ -4997,6 +6987,12 @@
             "state": "translated",
             "value": "画像が読み込まれていません"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载图像"
+          }
         }
       }
     },
@@ -5006,6 +7002,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "この画像にはカメラの EXIF メタデータが含まれていません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此图像未包含相机 EXIF 元数据。"
           }
         }
       }
@@ -5024,6 +7026,12 @@
             "state": "translated",
             "value": "画像が読み込まれていません。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "未加载任何图像。"
+          }
         }
       }
     },
@@ -5040,6 +7048,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "取り込んだファイルはありません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "暂无已导入文件。"
           }
         }
       }
@@ -5058,6 +7072,12 @@
             "state": "translated",
             "value": "レンズデータがありません。ファイルから lenspacks_hc3.aar を取り込んでください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "缺少镜头数据。请从“文件”导入 lenspacks_hc3.aar。"
+          }
         }
       }
     },
@@ -5075,6 +7095,12 @@
             "state": "translated",
             "value": "ノイズリダクション"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "降噪"
+          }
         }
       }
     },
@@ -5088,6 +7114,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "None"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "None"
@@ -5109,6 +7141,12 @@
             "state": "translated",
             "value": "通常"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准"
+          }
         }
       }
     },
@@ -5126,6 +7164,12 @@
             "state": "translated",
             "value": "露光を正規化"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归一化曝光"
+          }
         }
       }
     },
@@ -5135,6 +7179,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "非対応"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "不支持"
           }
         }
       }
@@ -5153,6 +7203,12 @@
             "state": "translated",
             "value": "この画像を処理するためのGPUメモリが不足しています。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理此图像所需的 GPU 显存不足。"
+          }
         }
       }
     },
@@ -5169,6 +7225,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ストレージの空きが足りません。必要: %1$@、空き: %2$@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "存储空间不足：需要 %1$@，可用 %2$@。"
           }
         }
       }
@@ -5187,6 +7249,12 @@
             "state": "translated",
             "value": "お知らせ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "提示"
+          }
         }
       }
     },
@@ -5204,6 +7272,12 @@
             "state": "translated",
             "value": "OK"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "好"
+          }
         }
       }
     },
@@ -5217,6 +7291,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OKLCh"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "OKLCh"
@@ -5238,6 +7318,12 @@
             "state": "translated",
             "value": "OKLrAB"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OKLrAB"
+          }
         }
       }
     },
@@ -5255,6 +7341,12 @@
             "state": "translated",
             "value": "オフ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "关闭"
+          }
         }
       }
     },
@@ -5268,6 +7360,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光学特性"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "光学特性"
@@ -5289,6 +7387,12 @@
             "state": "translated",
             "value": "光学・シャープネス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光学与锐化"
+          }
         }
       }
     },
@@ -5305,6 +7409,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "光学・分光"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光学与光谱"
           }
         }
       }
@@ -5323,6 +7433,12 @@
             "state": "translated",
             "value": "オリジナル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原图"
+          }
         }
       }
     },
@@ -5339,6 +7455,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "元のRAW"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "原始 RAW"
           }
         }
       }
@@ -5357,6 +7479,12 @@
             "state": "translated",
             "value": "出力色空間"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出色彩空间"
+          }
         }
       }
     },
@@ -5373,6 +7501,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "出力色域圧縮"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出色域压缩"
           }
         }
       }
@@ -5391,6 +7525,12 @@
             "state": "translated",
             "value": "出力モード"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "输出模式"
+          }
         }
       }
     },
@@ -5404,6 +7544,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "PNG 16b"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "PNG 16b"
@@ -5425,6 +7571,12 @@
             "state": "translated",
             "value": "部分測光"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "局部测光"
+          }
         }
       }
     },
@@ -5442,6 +7594,12 @@
             "state": "translated",
             "value": "粒子面積 (µm²)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "颗粒面积 (µm²)"
+          }
         }
       }
     },
@@ -5451,6 +7609,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写真情報"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片信息"
           }
         }
       }
@@ -5469,6 +7633,12 @@
             "state": "translated",
             "value": "写真ライブラリへのアクセスが拒否されました。設定でSOLBEに写真の追加を許可してください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片图库访问权限被拒绝。请在“设置”中允许 SOLBE 添加照片。"
+          }
         }
       }
     },
@@ -5485,6 +7655,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写真ライブラリ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片图库"
           }
         }
       }
@@ -5503,6 +7679,12 @@
             "state": "translated",
             "value": "ポジ（リバーサル）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反转片（正片）"
+          }
         }
       }
     },
@@ -5519,6 +7701,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "パワー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "强度指数"
           }
         }
       }
@@ -5537,6 +7725,12 @@
             "state": "translated",
             "value": "プリフラッシュ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预闪"
+          }
         }
       }
     },
@@ -5553,6 +7747,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プリフラッシュ露光"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预闪曝光"
           }
         }
       }
@@ -5571,6 +7771,12 @@
             "state": "translated",
             "value": "プリフラッシュ Mシフト"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预闪 M 偏移"
+          }
         }
       }
     },
@@ -5587,6 +7793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プリフラッシュ Yシフト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预闪 Y 偏移"
           }
         }
       }
@@ -5605,6 +7817,12 @@
             "state": "translated",
             "value": "書き出しを準備中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备导出…"
+          }
         }
       }
     },
@@ -5621,6 +7839,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ファイルを準備中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备文件…"
           }
         }
       }
@@ -5639,6 +7863,12 @@
             "state": "translated",
             "value": "レンズ光学を準備中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备镜头光学参数…"
+          }
         }
       }
     },
@@ -5655,6 +7885,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ベンチマークを準備中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备基准测试…"
           }
         }
       }
@@ -5673,6 +7909,12 @@
             "state": "translated",
             "value": "深度推定用の画像を準備中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在准备深度估计输入图像…"
+          }
         }
       }
     },
@@ -5690,6 +7932,12 @@
             "state": "translated",
             "value": "EXIFとカラープロファイルを保持"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保留 EXIF 与色彩配置文件"
+          }
         }
       }
     },
@@ -5699,6 +7947,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プレビュー / 書き出し"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "预览 / 导出"
           }
         }
       }
@@ -5717,6 +7971,12 @@
             "state": "translated",
             "value": "プリント"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "印相"
+          }
         }
       }
     },
@@ -5733,6 +7993,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プリントカーブ変形"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "印相曲线变形"
           }
         }
       }
@@ -5751,6 +8017,12 @@
             "state": "translated",
             "value": "プリント露光"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "印相曝光"
+          }
         }
       }
     },
@@ -5767,6 +8039,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "プリントグレア"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "印相眩光"
           }
         }
       }
@@ -5785,6 +8063,12 @@
             "state": "translated",
             "value": "印画紙"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "相纸"
+          }
         }
       }
     },
@@ -5798,6 +8082,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Pro"
@@ -5819,6 +8109,12 @@
             "state": "translated",
             "value": "Pro-Mist"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro-Mist"
+          }
         }
       }
     },
@@ -5832,6 +8128,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProRAW"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "ProRAW"
@@ -5853,6 +8155,12 @@
             "state": "translated",
             "value": "ProRAW / RAWコントロールはフィルムシミュレーション前のリニアセンサーデコード時に適用されます。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ProRAW / RAW 调节在胶片模拟前的线性传感器解码阶段生效。"
+          }
         }
       }
     },
@@ -5869,6 +8177,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "処理方法"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "处理方式"
           }
         }
       }
@@ -5887,6 +8201,12 @@
             "state": "translated",
             "value": "画質"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "画质"
+          }
         }
       }
     },
@@ -5904,6 +8224,12 @@
             "state": "translated",
             "value": "RAW"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW"
+          }
         }
       }
     },
@@ -5914,6 +8240,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAW デコーダー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW 解码器"
           }
         }
       }
@@ -5932,6 +8264,12 @@
             "state": "translated",
             "value": "RAWデコード"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW 解码"
+          }
         }
       }
     },
@@ -5948,6 +8286,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "RAW露出 (EV)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "RAW 曝光 (EV)"
           }
         }
       }
@@ -5966,6 +8310,12 @@
             "state": "translated",
             "value": "歪曲収差"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "径向畸变"
+          }
         }
       }
     },
@@ -5982,6 +8332,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "R"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "红"
           }
         }
       }
@@ -6000,6 +8356,12 @@
             "state": "translated",
             "value": "赤層ガンマ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "红层伽马"
+          }
         }
       }
     },
@@ -6016,6 +8378,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "深度モデルを解放し、光学ボケを開始しています…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在释放深度模型，开始光学散景渲染…"
           }
         }
       }
@@ -6034,6 +8402,12 @@
             "state": "translated",
             "value": "深度モデルを解放し、画像をGPUに転送中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在释放深度模型，正在上传图像至 GPU…"
+          }
         }
       }
     },
@@ -6050,6 +8424,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "光学ボケを描画中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在渲染光学散景…"
           }
         }
       }
@@ -6068,6 +8448,12 @@
             "state": "translated",
             "value": "現像中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在渲染…"
+          }
         }
       }
     },
@@ -6084,6 +8470,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "再正規化"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新归一化"
           }
         }
       }
@@ -6102,6 +8494,12 @@
             "state": "translated",
             "value": "リセット"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置"
+          }
         }
       }
     },
@@ -6118,6 +8516,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "すべてのパラメーターをリセット"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重置所有参数"
           }
         }
       }
@@ -6136,6 +8540,12 @@
             "state": "translated",
             "value": "初期設定に戻しますか？"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "恢复为默认设置？"
+          }
         }
       }
     },
@@ -6152,6 +8562,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$lld × %2$lld に縮小中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在缩放到 %1$lld × %2$lld…"
           }
         }
       }
@@ -6170,6 +8586,12 @@
             "state": "translated",
             "value": "解像度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分辨率"
+          }
         }
       }
     },
@@ -6186,6 +8608,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "解像度・メモリ"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分辨率与内存"
           }
         }
       }
@@ -6204,6 +8632,12 @@
             "state": "translated",
             "value": "プレビューの深度マップを再利用中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在复用预览深度图…"
+          }
         }
       }
     },
@@ -6220,6 +8654,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "再計測"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新测试"
           }
         }
       }
@@ -6238,10 +8678,15 @@
             "state": "translated",
             "value": "ベンチマークを実行"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "运行基准测试"
+          }
         }
       }
     },
-
     "Same-Layer Gamma (R/G/B)": {
       "extractionState": "manual",
       "localizations": {
@@ -6255,6 +8700,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "同層ガンマ (R/G/B)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同层伽马 (R/G/B)"
           }
         }
       }
@@ -6273,6 +8724,12 @@
             "state": "translated",
             "value": "同層抑制"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "同层抑制"
+          }
         }
       }
     },
@@ -6290,6 +8747,12 @@
             "state": "translated",
             "value": "テストチャート"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "测试图卡"
+          }
         }
       }
     },
@@ -6303,6 +8766,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "保存"
@@ -6324,6 +8793,12 @@
             "state": "translated",
             "value": "写真に保存"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "保存到“照片”"
+          }
         }
       }
     },
@@ -6341,6 +8816,12 @@
             "state": "translated",
             "value": "写真に保存しました"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已保存到“照片”"
+          }
         }
       }
     },
@@ -6350,6 +8831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ボケに使った深度を、別ファイルの 16-bit グレースケール PNG（白 = 近い）として保存します。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "将用于散景计算的深度另存为 16-bit 灰度 PNG（白色 = 较近）。"
           }
         }
       }
@@ -6368,6 +8855,12 @@
             "state": "translated",
             "value": "写真に保存中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在保存到“照片”…"
+          }
         }
       }
     },
@@ -6384,6 +8877,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "スキャナー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描仪"
           }
         }
       }
@@ -6402,6 +8901,12 @@
             "state": "translated",
             "value": "スキャナーレンズぼかし"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描仪镜头模糊"
+          }
         }
       }
     },
@@ -6418,6 +8923,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "散乱量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "散射强度"
           }
         }
       }
@@ -6436,6 +8947,12 @@
             "state": "translated",
             "value": "散乱コア (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "散射核心 (µm)"
+          }
         }
       }
     },
@@ -6452,6 +8969,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "散乱スケール"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "散射比例"
           }
         }
       }
@@ -6470,6 +8993,12 @@
             "state": "translated",
             "value": "散乱テール (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "散射拖尾 (µm)"
+          }
         }
       }
     },
@@ -6486,6 +9015,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "上から銘玉レンズを選ぶと、フィルム現像前のリニアDisplay P3空間で物理光学ボケをシミュレートします。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在上方选择经典镜头，即可在胶片模拟前的线性 Display P3 空间中模拟物理光学散景。"
           }
         }
       }
@@ -6504,6 +9039,12 @@
             "state": "translated",
             "value": "上からレンズを選ぶと、フィルム現像前のリニアDisplay P3空間で物理光学ボケをシミュレートします。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在上方选择镜头，即可在胶片模拟前的线性 Display P3 空间中模拟物理光学散景。"
+          }
         }
       }
     },
@@ -6520,6 +9061,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "センサー・色域"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "传感器与色域"
           }
         }
       }
@@ -6538,6 +9085,12 @@
             "state": "translated",
             "value": "シャドウブースト"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阴影提亮"
+          }
         }
       }
     },
@@ -6554,6 +9107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "共有"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享"
           }
         }
       }
@@ -6572,6 +9131,12 @@
             "state": "translated",
             "value": "共有 / ファイルに保存"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "分享 / 存储到“文件”"
+          }
         }
       }
     },
@@ -6581,6 +9146,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "シャッター速度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "快门速度"
           }
         }
       }
@@ -6599,6 +9170,12 @@
             "state": "translated",
             "value": "フィルム現像をシミュレート中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在模拟胶片…"
+          }
         }
       }
     },
@@ -6615,6 +9192,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "スロープ (nm)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "斜率 (nm)"
           }
         }
       }
@@ -6633,6 +9216,12 @@
             "state": "translated",
             "value": "低感度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低速层"
+          }
         }
       }
     },
@@ -6650,6 +9239,12 @@
             "state": "translated",
             "value": "低感度層ガンマ"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "低速层伽马"
+          }
         }
       }
     },
@@ -6659,6 +9254,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "ソース形式"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "源文件格式"
           }
         }
       }
@@ -6677,6 +9278,12 @@
             "state": "translated",
             "value": "空間スケール"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "空间尺度"
+          }
         }
       }
     },
@@ -6693,6 +9300,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "分光ガウスぼかし"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光谱高斯模糊"
           }
         }
       }
@@ -6711,6 +9324,12 @@
             "state": "translated",
             "value": "分光アップサンプリング"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "光谱上采样"
+          }
         }
       }
     },
@@ -6724,6 +9343,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "SOLBE"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "SOLBE"
@@ -6745,6 +9370,12 @@
             "state": "translated",
             "value": "SOLBE のフィルム・プリント・スキャナー処理をバイパスします。RAW 現像とレンズエミュレーション（ボケ・被写界深度）は引き続き適用できます。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "已跳过 SOLBE 的胶片、印相与扫描仪流程。你仍可调整 RAW 设置并应用镜头模拟（散景与景深）。"
+          }
         }
       }
     },
@@ -6762,6 +9393,12 @@
             "state": "translated",
             "value": "標準"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准"
+          }
         }
       }
     },
@@ -6771,6 +9408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "標準画像"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准图像"
           }
         }
       }
@@ -6789,6 +9432,12 @@
             "state": "translated",
             "value": "標準画像（RAW設定は無効）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "标准图像（RAW 控制不可用）"
+          }
         }
       }
     },
@@ -6805,6 +9454,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "フィルター強度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "滤镜强度"
           }
         }
       }
@@ -6823,6 +9478,12 @@
             "state": "translated",
             "value": "サブレイヤー"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "子层数"
+          }
         }
       }
     },
@@ -6840,6 +9501,12 @@
             "state": "translated",
             "value": "元レンズボケを減算"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "减去原生镜头模糊"
+          }
         }
       }
     },
@@ -6850,6 +9517,12 @@
             "state": "translated",
             "value": "対応"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持"
+          }
         }
       }
     },
@@ -6859,6 +9532,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "対応デコーダー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "支持的解码器"
           }
         }
       }
@@ -6873,6 +9552,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "TIFF 16b"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "TIFF 16b"
@@ -6894,6 +9579,12 @@
             "state": "translated",
             "value": "テール重み"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拖尾权重"
+          }
         }
       }
     },
@@ -6910,6 +9601,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "画像をタップしてピント位置を指定"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点图像任意位置对焦"
           }
         }
       }
@@ -6928,6 +9625,12 @@
             "state": "translated",
             "value": "タップまたはピント枠付近をドラッグで調整"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "轻点或拖动对焦框附近以调整对焦"
+          }
         }
       }
     },
@@ -6944,6 +9647,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色温度 (K)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色温 (K)"
           }
         }
       }
@@ -6962,6 +9671,12 @@
             "state": "translated",
             "value": "このデバイスではMetal GPUを利用できません。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此设备不支持 Metal GPU。"
+          }
         }
       }
     },
@@ -6978,6 +9693,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "写真ライブラリを利用できません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "照片图库不可用。"
           }
         }
       }
@@ -6996,6 +9717,12 @@
             "state": "translated",
             "value": "アーカイブに不正なパスが含まれています（%@）。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归档中包含无效路径（%@）。"
+          }
         }
       }
     },
@@ -7012,6 +9739,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アーカイブに .lenspack のレンズデータが含まれていません。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归档中不包含 .lenspack 镜头数据。"
           }
         }
       }
@@ -7030,6 +9763,12 @@
             "state": "translated",
             "value": "アーカイブが %@ の位置で途切れています。ファイルが不完全です。iCloud からのダウンロードが終わっていない可能性があります。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "归档在 %@ 处意外结束，文件不完整；iCloud 可能尚未下载完成。"
+          }
         }
       }
     },
@@ -7046,6 +9785,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iCloud からの %1$@ のダウンロードが完了しませんでした（%2$lld 分間進行なし、%3$@）。ネットワークと空き容量を確認し、アプリを開いたままもう一度お試しください。ダウンロード済みの部分は保持されます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 iCloud 下载 %1$@ 未完成（已 %2$lld 分钟无进度，%3$@）。请检查网络与剩余存储空间，保持应用在前台后重试。已下载部分会保留。"
           }
         }
       }
@@ -7064,6 +9809,12 @@
             "state": "translated",
             "value": "画像をデコードできませんでした。ファイルが破損しているか、対応していない形式の可能性があります。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法解码图像。文件可能已损坏或格式不受支持。"
+          }
         }
       }
     },
@@ -7080,6 +9831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "書き出し用に画像をエンコードできませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法为导出编码图像。"
           }
         }
       }
@@ -7098,6 +9855,12 @@
             "state": "translated",
             "value": "画像が写真ライブラリに保存されました。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "图像已保存到你的照片图库。"
+          }
         }
       }
     },
@@ -7114,6 +9877,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "レンズデータ %1$@ が正しくありません（%2$@）。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "镜头数据 %1$@ 无效（%2$@）。"
           }
         }
       }
@@ -7132,6 +9901,12 @@
             "state": "translated",
             "value": "モデルが不完全です（%@）。.mlmodelc フォルダごとiCloud Driveにコピーし、アップロードが終わるまで待ってください。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "模型不完整（%@）。请将整个 .mlmodelc 文件夹拷贝到 iCloud 云盘并等待上传完成。"
+          }
         }
       }
     },
@@ -7148,6 +9923,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このRAWファイルを現像用に開けませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法打开此 RAW 文件进行解码。"
           }
         }
       }
@@ -7166,6 +9947,12 @@
             "state": "translated",
             "value": "このRAWファイルには対応するローカルトーンマップがありません。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "此 RAW 文件不包含受支持的局部色调映射。"
+          }
         }
       }
     },
@@ -7182,6 +9969,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "このファイルを画像として読み込めませんでした。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法将此文件作为图像读取。"
           }
         }
       }
@@ -7200,6 +9993,12 @@
             "state": "translated",
             "value": "しきい値"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "阈值"
+          }
         }
       }
     },
@@ -7216,6 +10015,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色被り補正"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色调"
           }
         }
       }
@@ -7234,6 +10039,12 @@
             "state": "translated",
             "value": "深度マップ表示切替"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "切换深度图显示"
+          }
         }
       }
     },
@@ -7250,6 +10061,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トーン・バランス"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色调与平衡"
           }
         }
       }
@@ -7268,6 +10085,12 @@
             "state": "translated",
             "value": "トーン・ホワイトバランス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色调与白平衡"
+          }
         }
       }
     },
@@ -7284,6 +10107,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "合計 %@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "总计 %@"
           }
         }
       }
@@ -7302,6 +10131,12 @@
             "state": "translated",
             "value": "UVカットフィルター"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "紫外截止滤镜"
+          }
         }
       }
     },
@@ -7315,6 +10150,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ultra"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "Ultra"
@@ -7336,6 +10177,12 @@
             "state": "translated",
             "value": "選択した写真のデータを読み込めませんでした。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法加载所选照片数据。"
+          }
         }
       }
     },
@@ -7352,6 +10199,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アンシャープマスク 適用量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锐化遮罩强度"
           }
         }
       }
@@ -7370,6 +10223,12 @@
             "state": "translated",
             "value": "アンシャープマスク 半径 (σ)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锐化遮罩半径 (σ)"
+          }
         }
       }
     },
@@ -7386,6 +10245,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "内面反射グレア"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "内反射眩光"
           }
         }
       }
@@ -7404,6 +10269,12 @@
             "state": "translated",
             "value": "モデルを検証中…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在验证模型…"
+          }
         }
       }
     },
@@ -7420,6 +10291,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "iCloud から %1$@ のダウンロードを待っています…（%2$lld 秒）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "正在等待 iCloud 下载 %1$@…（%2$lld 秒）"
           }
         }
       }
@@ -7438,6 +10315,12 @@
             "state": "translated",
             "value": "ホワイトバランス"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白平衡"
+          }
         }
       }
     },
@@ -7454,6 +10337,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "白レベル"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白电平"
           }
         }
       }
@@ -7472,6 +10361,12 @@
             "state": "translated",
             "value": "ホワイトポイント補正"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "白点校正"
+          }
         }
       }
     },
@@ -7488,6 +10383,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "イエロー基準値 (Y)"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黄色中性值 (Y)"
           }
         }
       }
@@ -7506,6 +10407,12 @@
             "state": "translated",
             "value": "イエローシフト (Y)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "黄色偏移 (Y)"
+          }
         }
       }
     },
@@ -7522,6 +10429,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルの検証"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "验证模型"
           }
         }
       }
@@ -7540,6 +10453,12 @@
             "state": "translated",
             "value": "モデルのコンパイル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "编译模型"
+          }
         }
       }
     },
@@ -7556,6 +10475,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルのコピー"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "拷贝模型"
           }
         }
       }
@@ -7574,6 +10499,12 @@
             "state": "translated",
             "value": "iCloud からのダウンロード"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "从 iCloud 下载"
+          }
         }
       }
     },
@@ -7590,6 +10521,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アーカイブの展開"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "解压归档"
           }
         }
       }
@@ -7608,6 +10545,12 @@
             "state": "translated",
             "value": "iCloud から %1$@ をダウンロードできませんでした: %2$@"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "无法从 iCloud 下载 %1$@：%2$@"
+          }
         }
       }
     },
@@ -7624,6 +10567,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "モデルのインストール"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "安装模型"
           }
         }
       }
@@ -7642,6 +10591,12 @@
             "state": "translated",
             "value": "選択した項目を開く処理"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开所选项目"
+          }
         }
       }
     },
@@ -7655,6 +10610,12 @@
           }
         },
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "sRGB"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "sRGB"
@@ -7676,6 +10637,12 @@
             "state": "translated",
             "value": "·"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "·"
+          }
         }
       }
     },
@@ -7686,6 +10653,12 @@
             "state": "translated",
             "value": "LaMa（lama_w1.aar）を読み込むと、書き出しでレンズのぼかしを使えます。"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入 LaMa（lama_w1.aar）即可在导出时使用镜头虚化。"
+          }
         }
       }
     },
@@ -7695,6 +10668,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "LaMa で背景を補完できませんでした。%@"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "LaMa 无法补全背景：%@"
           }
         }
       }
@@ -7712,6 +10691,12 @@
             "state": "translated",
             "value": "LaMa を取り込む"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导入 LaMa"
+          }
         }
       }
     },
@@ -7727,6 +10712,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "追加書き出し"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "附加导出"
           }
         }
       }
@@ -7744,6 +10735,12 @@
             "state": "translated",
             "value": "深度マップ画像"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "深度图图像"
+          }
         }
       }
     },
@@ -7759,6 +10756,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Depth Pro 2（%@）で深度を推定中…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Depth Pro 2（%@）…"
           }
         }
       }
@@ -7776,6 +10779,12 @@
             "state": "translated",
             "value": "残り約 %lld 秒"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剩余约 %lld 秒"
+          }
         }
       }
     },
@@ -7791,6 +10800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "残り約 %1$lld 分 %2$lld 秒"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剩余约 %1$lld 分 %2$lld 秒"
           }
         }
       }
@@ -7808,6 +10823,12 @@
             "state": "translated",
             "value": "まもなく完了…"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "即将完成…"
+          }
         }
       }
     },
@@ -7815,6 +10836,12 @@
       "extractionState": "manual",
       "localizations": {
         "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "物理"
+          }
+        },
+        "zh-Hans": {
           "stringUnit": {
             "state": "translated",
             "value": "物理"
@@ -7829,6 +10856,12 @@
             "state": "translated",
             "value": "スキャナーモデル"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描仪型号"
+          }
         }
       }
     },
@@ -7838,6 +10871,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "トーンコントラスト"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色调对比度"
           }
         }
       }
@@ -7849,6 +10888,12 @@
             "state": "translated",
             "value": "色ノイズ低減（粒子制御）"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色度降噪（颗粒控制）"
+          }
         }
       }
     },
@@ -7858,6 +10903,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "色ノイズ低減 適用量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色度降噪强度"
           }
         }
       }
@@ -7869,6 +10920,12 @@
             "state": "translated",
             "value": "色ノイズ低減 σ (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "色度降噪 σ (µm)"
+          }
         }
       }
     },
@@ -7878,6 +10935,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アンシャープマスク（輝度）"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "锐化遮罩（亮度）"
           }
         }
       }
@@ -7889,6 +10952,12 @@
             "state": "translated",
             "value": "アンシャープマスク σ (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USM σ (µm)"
+          }
         }
       }
     },
@@ -7898,6 +10967,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "アンシャープマスク 適用量"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "USM 强度"
           }
         }
       }
@@ -7909,6 +10984,12 @@
             "state": "translated",
             "value": "スキャナーレンズぼかし (µm)"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "扫描仪镜头模糊 (µm)"
+          }
         }
       }
     },
@@ -7918,6 +10999,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "書き出し用 AI 処理"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "导出 AI 处理"
           }
         }
       }
@@ -7929,6 +11016,12 @@
             "state": "translated",
             "value": "デジタルネガスキャン"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "负片数字直扫"
+          }
         }
       }
     },
@@ -7938,6 +11031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "デジタルポジスキャン"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "反转片数字直扫"
           }
         }
       }
@@ -7949,6 +11048,12 @@
             "state": "translated",
             "value": "デジタルスキャンが有効です"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "数字直扫已启用"
+          }
         }
       }
     },
@@ -7958,6 +11063,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "引き伸ばし機と印画紙の処理は省略されます。モードはフィルムタブで変更できます。"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "放大机与相纸模拟已跳过，可在“胶片”标签页切换模式。"
           }
         }
       }
@@ -7969,6 +11080,12 @@
             "state": "translated",
             "value": "彩度"
           }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "饱和度"
+          }
         }
       }
     },
@@ -7978,6 +11095,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "自然な彩度"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "自然饱和度"
           }
         }
       }

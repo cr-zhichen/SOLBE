@@ -364,6 +364,7 @@
 			knownRegions = (
 				en,
 				ja,
+				"zh-Hans",
 				Base,
 			);
 			mainGroup = CC5D242D023A9271190EA7C6;
